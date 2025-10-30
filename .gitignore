@@ -1,0 +1,11 @@
+*.zip
+*.pdf
+*.docx
+data/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+*.pt
+.DS_Store
+Thumbs.db
